@@ -191,8 +191,9 @@ feed. Chat screens use the same type, kept minimal and close to the real product
 
 Assets: the HANS mark for dark backgrounds at https://app.joinhans.io/assets/brand/hans/hans-mark-white.svg and
 Hana's portrait at https://app.joinhans.io/hansians/previews/0002-5616dfa53b50.webp. Both are referenced here, not
-embedded, and the edit uses HANS's own files of them unchanged. The portrait appears only beside Hana's replies. There is no UBAI claim in this
-film, so the UBAI coin is not needed; any later cut that mentions UBAI uses the official coin.
+embedded, and the edit uses HANS's own files of them unchanged. The portrait appears only beside Hana's replies.
+There is no UBAI claim in this film, so the UBAI coin is not needed; any later cut that mentions UBAI uses the
+official coin.
 
 Motif and sound: the four-note felt-piano phrase is the sound of the motif and the lighthouse beam is its picture. In
 Scene 01 the notes fall out of time with the beam; in Scenes 04 and 05 they land on it. Under them, a hype track: a
