@@ -1,4 +1,4 @@
-# Four Notes in the Dark
+# Hana Teaser: Four Notes in the Dark
 
 ## TL;DR
 
@@ -16,10 +16,10 @@ action. Does this introduction capture the connection you imagined?
 ## Audience and aim
 
 The film is for HANS Society members who have something half finished: a film without a score, a song without
-words, a plan without a partner. Many of them have not opened "Chat with Hana" yet. They will meet it as a landscape
-teaser, often muted, in a feed, on a video page or on a screen at a HANS event. In under a minute they should know
-three things: Hana is the AI host of HANS Society; she can introduce two members who share an interest; and neither
-learns who the other is until both say yes. They should feel the small rush of two strangers who were always meant
+words, a plan without a partner, and who may not have tried Hana's introductions yet. They will meet it as a
+landscape teaser, often muted, in a feed or on a video page. In under a minute they should know three things: Hana
+is the AI host of HANS Society; she can introduce two members who share an interest; and neither learns who the
+other is until both say yes. They should feel the small rush of two strangers who were always meant
 to meet finally doing so. There is no invitation and no web address. What we want is for viewers to think "that
 could be me" and remember Hana by name and by the HANS mark.
 
@@ -34,9 +34,9 @@ times in silence. Far off, a teal trail plays four soft notes, and each note blo
 is not. They pass within a frame of each other and drift apart. Over this, a member's question types itself out: "Who
 could give my silent film its sound?"
 
-The amber trail is Mira, a signed-in member. She taps "Chat with Hana". The HANS mark and the name Hana appear
-together as Hana's first reply arrives, with her portrait, introducing herself as the AI host of HANS Society. This
-is the first natural mention of the product, and it comes after the hook, not before it.
+The amber trail is Mira, a signed-in member. She taps "Chat with Hana", and the white HANS mark sits beside the name
+on that button: the first mention of the product, paired with the mark, after the hook and not before it. Hana's
+first reply arrives with her portrait and introduces her as the AI host of HANS Society.
 
 Both members have already approved their own intros. Hana reads them and sees the match: Mira's film needs a sound,
 and the teal trail, Tomas, has four notes looking for a picture. She asks Mira privately first, then Tomas, never
@@ -62,6 +62,9 @@ one specific moment: the fourth note landing on the fourth turn.
 - The screens. The chat screens are stylised versions of the introduction flow described in the brief: "Chat with
   Hana", a private ask to each member in turn, hidden names, "Yes, introduce us" from both, then a private chat. The
   button labels and wording should be checked against the live product before production.
+- The scope. The idea speaks of the fragmented nature of relationships in the world. This storyline tells it through
+  one creative pair rather than friendship or work in general, because one specific match is easier to feel in under
+  a minute. A different pair, such as two founders or two neighbours, would keep the same shape.
 - The voice. A single narrator speaks three short lines in the first three scenes. Hana's replies appear as on-screen
   text only, because no approved voice for Hana is given. The last two scenes have no speech.
 - The credit. "Powered by HANS Society" is the end credit. An editorial cut may use "A HANS Society film" if HANS
@@ -69,9 +72,12 @@ one specific moment: the fourth note landing on the fourth turn.
 
 ## Scenes
 
+Five scenes run end to end with no gaps, from 0 to 53 seconds. Spoken words sit in the first three scenes only, so
+the first exchange and the close play without a voice over them.
+
 ### Scene 01: The miss
 
-Start 0 s, end 9 s.
+Start 0 s, end 8 s.
 
 What viewers see: black space. An amber trail of particles sweeps into frame and turns four times like a lighthouse
 beam. A thin, soft-edged card rides at its tip for a moment and reads "Intro approved". Far to the right, a teal trail
@@ -91,12 +97,13 @@ curves down towards a single glowing button.
 
 ### Scene 02: Chat with Hana
 
-Start 9 s, end 19 s.
+Start 8 s, end 18 s.
 
-What viewers see: the amber trail touches a button that reads "Chat with Hana", and the tap sends a ripple of amber
-particles outward. A small label in the corner reads "Signed in as Mira". Mira's question settles into a chat panel
-floating in the dark. As the name Hana first appears, the white HANS mark resolves beside it as one lockup, "HANS
-mark + Hana", held for two seconds in the upper left of the panel. Hana's first reply arrives beside her portrait.
+What viewers see: the amber trail curves down to a button that reads "Chat with Hana", with the white HANS mark
+beside the name. This is the product's first mention, and the mark and the name arrive together as one lockup. The
+tap sends a ripple of amber particles outward. A small label in the corner reads "Signed in as Mira". Mira's question
+settles into a chat panel floating in the dark, the lockup holds at the top of the panel, and Hana's first reply
+arrives beside her portrait.
 
 What viewers hear: the sub pulse steps up to a steady beat. A soft chime on the tap. The four-note phrase is not
 heard here; the absence is part of the build.
@@ -104,41 +111,40 @@ heard here; the absence is part of the build.
 Spoken words, narrator: "Meet Hana, the AI host of HANS Society."
 
 On-screen words: "Chat with Hana". "Signed in as Mira". Hana's reply: "Hi Mira. I'm Hana, the AI host of HANS
-Society. Let me look for a member who has that sound."
+Society. Let me look for who has that sound."
 
 Into the next scene: Hana's reply glows and its particles lift off the panel and fan out into the dark, searching,
 until two small cards drift into view.
 
 ### Scene 03: One at a time
 
-Start 19 s, end 31 s.
+Start 18 s, end 32 s.
 
 What viewers see: two intro cards float in the dark, neither showing a name or a face, each marked "Intro approved".
-One reads "Finished a silent short. It still needs a sound." The other reads "Four notes, still looking for a
-picture." The words "needs a sound" and "looking for a picture" glow and a thin line of light joins them. Then two
-private asks, never on screen together. First, inside an amber-edged panel, Hana asks Mira; a finger taps "Yes,
-introduce us". The panel closes. Then, inside a teal-edged panel, Hana asks Tomas; he taps "Yes, introduce us". Each
-panel names the other only as "a member".
+One reads "Silent film. Needs a sound." The other reads "Four notes. Needs a picture." The two "Needs" lines glow and
+a thin line of light joins them. Then two private asks, never on screen together. First, inside an amber-edged panel,
+Hana asks Mira, and a finger taps "Yes, introduce us". The panel closes. Then, inside a teal-edged panel, Hana asks
+Tomas, and he taps "Yes, introduce us". Each panel names the other only as "a member", with the same line beneath:
+"Names stay hidden until you both say yes."
 
 What viewers hear: the beat builds, a rising riser under each private ask, and a single click on each "Yes". On the
 second "Yes" the riser cuts to silence for half a second.
 
 Spoken words, narrator: "She spots what you share, then asks you each, privately. No names until you both say yes."
 
-On-screen words: "Intro approved" (on both cards). "Finished a silent short. It still needs a sound." "Four notes,
-still looking for a picture." To Mira: "A member has four notes looking for a picture. Shall I introduce you? Names
-stay hidden until you both say yes." To Tomas: "A member has a silent film that needs a sound. Shall I introduce you?
-Names stay hidden until you both say yes." "Yes, introduce us" (twice).
+On-screen words: "Intro approved" (on both cards). "Silent film. Needs a sound." "Four notes. Needs a picture." To
+Mira: "A member has four notes for your film. Introduce you?" To Tomas: "A member has a film for your four notes.
+Introduce you?" Under each: "Names stay hidden until you both say yes." "Yes, introduce us" (twice).
 
 Into the next scene: in the half second of silence, the two panels slide together into one, and the names "Mira" and
 "Tomas" appear at its top.
 
 ### Scene 04: The first exchange
 
-Start 31 s, end 44 s.
+Start 32 s, end 45 s.
 
 What viewers see: the private chat opens with both names. Mira's message appears. Behind the chat, the amber trail
-turns its four turns again. Tomas replies, and a short audio clip appears below his message, shown as four bars. As
+turns four times again. Tomas replies, and a short audio clip appears below his message, shown as four bars. As
 each bar lights, the teal trail sends one ring of light across the dark, and this time each ring lands exactly on a
 turn of the amber beam, so the beam flares four times. On the fourth flare the two trails touch and braid into one.
 The chat panel dissolves into the joined trail.
@@ -148,14 +154,14 @@ track hits on the fourth note with a deep swell.
 
 Spoken words: none. The exchange lands on its own.
 
-On-screen words: "Mira and Tomas are now connected." Mira: "My film ends on a light turning four times. It has no
-sound." Tomas: "Then it has been waiting for these." The clip label: "four notes".
+On-screen words: the chat's header shows both names, "Mira" and "Tomas". Mira: "My film ends on a light turning
+four times. It has no sound." Tomas: "Then it has been waiting for these." The clip label: "four notes".
 
 Into the next scene: the braided trail pulls back from the camera and straightens into a single steady beam.
 
 ### Scene 05: One beam
 
-Start 44 s, end 52 s.
+Start 45 s, end 53 s.
 
 What viewers see: the same black space as the first frame. The joined trail, amber and teal woven together, turns
 like a lighthouse beam, slowly and steadily. The white HANS mark fades in at the centre of the beam's sweep, with
@@ -184,8 +190,8 @@ Type: one clean sans serif in white for all on-screen words, sentence case, larg
 feed. Chat screens use the same type, kept minimal and close to the real product.
 
 Assets: the HANS mark for dark backgrounds at https://app.joinhans.io/assets/brand/hans/hans-mark-white.svg and
-Hana's portrait at https://app.joinhans.io/hansians/previews/0002-5616dfa53b50.webp, both used as references and
-recreated in the edit, not embedded. The portrait appears only beside Hana's replies. There is no UBAI claim in this
+Hana's portrait at https://app.joinhans.io/hansians/previews/0002-5616dfa53b50.webp. Both are referenced here, not
+embedded, and the edit uses HANS's own files of them unchanged. The portrait appears only beside Hana's replies. There is no UBAI claim in this
 film, so the UBAI coin is not needed; any later cut that mentions UBAI uses the official coin.
 
 Motif and sound: the four-note felt-piano phrase is the sound of the motif and the lighthouse beam is its picture. In
